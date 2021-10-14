@@ -107,7 +107,8 @@ Kubernetes运行在应用级别而不是硬件级，因此提供了普通PaaS平
 基于极值理论(EVT, Extreme Value Theory)检测流单变量时间序列中的异常值，该理论不需要手动设置阈值，也不对分布进行假设
 
 ## EVT
-在较弱的条件下，极端事件的分布
+## EVD
+> TDOO
 
 # DyCause
 ## 框架
